@@ -22,6 +22,7 @@ import testimonialImage from '../images/testimonial.webp';*/
 import montreal from '../images/montreal_wide_darker.jpg';
 import arena from '../images/portfolio/arena_mini.jpg';
 import bica from '../images/portfolio/bica.png';
+import brain_symphony from '../images/portfolio/brain_symphony_overview_diagram.jpg';
 import brain_thumbnail from '../images/portfolio/brain_thumbnail.png';
 import concussion from '../images/portfolio/concussion.jpg';
 import cross_freq from '../images/portfolio/cross_freq_coupling.png';
@@ -275,12 +276,20 @@ export const skills: SkillGroup[] = [
  */
 export const portfolioItems: PortfolioItem[] = [
   {
+    title: 'OCD Symphony',
+    year: 2026,
+    description: "Neuro-AI Foundation Model for OCD",
+    url: 'https://sebnaze.github.io/OCD_Symphony/',
+    image: brain_symphony,
+  },
+  {
     title: 'ARENA bootcamp',
     year: 2026,
     description: "Alignement Research Research Accelerator",
     url: 'https://github.com/sebnaze/ARENA',
     image: arena,
-  },{
+  },
+  {
     title: 'Simplex Takehome',
     year: 2026,
     description: "Analyzing Transformer's internal representations through computational mechanics.",
